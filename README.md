@@ -1,7 +1,5 @@
 ---
 license: apple-amlr
-license_name: apple-ascl
-license_link: https://github.com/apple/ml-fastvlm/blob/main/LICENSE_MODEL
 library_name: ml-fastvlm
 tags:
 - transformers
